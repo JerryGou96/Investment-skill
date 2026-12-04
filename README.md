@@ -4,7 +4,7 @@ Jerry 的投资研究与交易框架技能库。每个技能独立一个文件�
 
 `Finance-Skill` 的技能已直接整合到本仓库根目录，与其他技能使用相同结构。每个技能只保留一个维护目录；来源说明和原始许可放在对应技能文件夹内。
 
-本仓库提供 21 个投资相关技能目录，覆盖公司研究、财报研究、市场宏观、组合复盘、交易框架及数据分析。包括个人框架、定制流程和注明来源的第三方改编；详细来源见各目录的 `ORIGIN.md`。
+本仓库提供 22 个投资相关技能目录，覆盖公司研究、财报研究、市场宏观、组合复盘、交易框架及数据分析。包括个人框架、定制流程和注明来源的第三方改编；详细来源见各目录的 `ORIGIN.md`。
 
 ## 从哪里开始
 
@@ -37,6 +37,7 @@ Jerry 的投资研究与交易框架技能库。每个技能独立一个文件�
 | 账户完整复盘 / Tiger 简报 | [daily-portfolio-review](daily-portfolio-review/README.md) / [trading-review](trading-review/README.md) |
 | 箱体突破或缺口回踩 | [frank-trading-setups](frank-trading-setups/README.md) |
 | 美股日报 / 跨资产周报 | [us-market-close-recap](us-market-close-recap/README.md) / [us-weekly-cross-asset-recap](us-weekly-cross-asset-recap/README.md) |
+| TMT 风格日度叙事 | [tmt-narrative-analysis](tmt-narrative-analysis/README.md) |
 
 ## 一个技能的结构
 

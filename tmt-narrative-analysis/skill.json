@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "tmt-narrative-analysis",
+  "version": "1.0.0",
+  "summary": "TMT Breakout 风格的日度与定期市场叙事分析",
+  "category": "市场与宏观",
+  "maintainer": "JerryGou96",
+  "skill_dependencies": [],
+  "runtime_requirements": [
+    "Agent 可用的网页/资料读取能力；使用最新信息时需联网核验"
+  ],
+  "origin": {
+    "kind": "attributed-framework-adaptation",
+    "evidence": "Distilled from TMT Breakout's 2026-12-03 close note forwarded by the owner, compiled 2026-12-04."
+  },
+  "license_status": "not-established-by-this-migration",
+  "publication_status": "repository-managed",
+  "baseline_date": "2026-12-04"
+}

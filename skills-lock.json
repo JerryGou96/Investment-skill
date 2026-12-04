@@ -231,6 +231,17 @@
         "skill.json": "debd1f16a47d7a0cc5e01eba05e84ae433c036d4056dfcb6bd4eb446af379dd0"
       }
     },
+    "tmt-narrative-analysis": {
+      "version": "1.0.0",
+      "sha256": "6ff87a1b5c419488e7884661874cf28243f55cac46d1f26e25d73c797d884105",
+      "files": {
+        "CHANGELOG.md": "f77f1e323394c35888dd20e4d060ba28f7575cc7548726296dfded2b24c98b75",
+        "ORIGIN.md": "487282118995c51277e893e9f3278dee631bfd2722c86cdfaf60c47a437502f0",
+        "README.md": "f50cad9970ef1bed6686afbb45cd1c454c9556dfe625da34620eed87c67799df",
+        "SKILL.md": "b9eede0b08c7255bb79429c7b48deabca69f865c3ee672e1942fa3c073e04b77",
+        "skill.json": "846a9a5e18345941313394e42383767ef0cf7496c1d2698d747b5ca08d28a18d"
+      }
+    },
     "trading-review": {
       "version": "1.0.0",
       "sha256": "46d79157ebf7107cddeb62355fe08b712fcc8f13e40a7f78884955e29417dbb3",
