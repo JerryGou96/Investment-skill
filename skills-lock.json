@@ -27,14 +27,15 @@
       }
     },
     "catalyst-calendar": {
-      "version": "1.1.0",
-      "sha256": "9fff23dbabc0cdf667d23544b9fea9d6a47b3bfc346dd56d29b71ed08fa18459",
+      "version": "1.2.0",
+      "sha256": "017ba0f7e61116f7d50b7fb23044f30e6919445424d2fe9cd6e36e60680e79a0",
       "files": {
-        "CHANGELOG.md": "71c0988c57e78e206ed4ec3f1a91d6b40a5451968ad1f02211f7041d29b5b609",
-        "ORIGIN.md": "44e53db383da8927e53469eacb305f88f0a22e9fa98d0a4c55e82cfca1acfd4a",
-        "README.md": "8467e6f006accbc31a3242a1b0273f4ff629b68d9bff73e630287c847140fda7",
-        "SKILL.md": "48733508e92b2212538372cf45145746968474f9d0dbb16a15ea8e0722130a5d",
-        "skill.json": "33b44efadbc353b4e793814d9881c2d26195b523700d00307cd60b9434b53cf1"
+        "CHANGELOG.md": "9bf246a5d044553e6e2f9d89634e6ad8c2aaf1889125172e9fc7514e7554b403",
+        "ORIGIN.md": "88bae3bc7cab5cc970131bdb0b7073a91bb877eb5585d5951e721e0aa03b5233",
+        "README.md": "dc7dc23ee233afa7f3adcd15109c0486099231c4a89892e469575dffb1342d2d",
+        "SKILL.md": "fede44db4a1f7c2358f9462e1808b0b29c10c56295f74631dbc01edfca59483c",
+        "references/ai-supply-chain-nodes.md": "6cb57d4ecc345a08b9e96e5edaddb5c668a2c5fe9fc997112450d0a69f2f6bea",
+        "skill.json": "e5a563a451210e78905df45643780b0c5519b7666a5213a1703150b9d7391a4e"
       }
     },
     "comex-delivery-analysis": {
