@@ -13,6 +13,7 @@
 | [earnings-recap](earnings-recap/README.md) | 财报研究 | 财报事实速览与股价反应 | 1.0.0 | local-import-origin-unconfirmed |
 | [financial-report-analyzer](financial-report-analyzer/README.md) | 财报研究 | 年报、季报的财务质量与比率分析 | 1.0.0 | local-import-origin-unconfirmed |
 | [frank-trading-setups](frank-trading-setups/README.md) | 交易框架 | 统一的放量区间突破与利好跳空回踩模型 | 1.0.0 | attributed-framework-adaptation |
+| [fundamental-deep-dive](fundamental-deep-dive/README.md) | 公司研究 | 按李录 Timberland 八步法做个股基本面分析 | 1.0.0 | attributed-framework-adaptation |
 | [nfp-labor-market-analysis](nfp-labor-market-analysis/README.md) | 市场与宏观 | 非农报告与劳动力市场结构分析 | 1.0.1 | local-framework |
 | [post-earnings-investment-review](post-earnings-investment-review/README.md) | 财报研究 | 保留 investment 定制的财报投资判断 | 1.0.0 | local-customization |
 | [saas-valuation-analyzer](saas-valuation-analyzer/README.md) | 公司研究 | SaaS 估值、增长效率和经营指标分析 | 1.0.0 | local-customization |
