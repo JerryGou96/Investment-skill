@@ -1,82 +1,97 @@
 ---
 name: catalyst-calendar
-description: Discover industry-level catalysts and build an investment catalyst calendar for stocks, sectors, crypto, and macro events. Use when Jerry asks for catalyst calendar, upcoming catalysts, earnings calendar, event calendar, catalyst tracker, 未来催化剂, 催化剂日历, 事件日历, 未来4-8周事件, earnings/FOMC/CPI/FDA/conference/product launch/regulatory event tracking, or wants to prioritize positions/watchlist names around upcoming market-moving events.
+description: >-
+  做催化剂日历、未来事件日历、财报日历或「下周要关注什么」时使用。覆盖美国宏观与 Fed、中国与港股、流动性与财政、AI
+  产业链节点、股票供给与资金流、政策监管地缘与加密、休市日；每条写一句「看什么」并挂到观点库，含潜在变盘点推演和事后复盘闭环。
 ---
+# Catalyst Calendar（催化剂日历）
 
-# Catalyst Calendar
+## 目标
+为用户的观点库、持仓、关注清单和主题，做一份前瞻的市场事件日历。目的有三个：分配注意力、管理二元事件风险、提前准备事件前后的研究。每条事件都要落到「它会让什么变得可知」和「它检验哪条观点」。
 
-Adapted from Anthropic's `financial-services` catalyst-calendar skill for Jerry's OpenClaw/JJ-I workflow.
+## 输入（缺了才问）
+- 范围：观点库或关注清单里的标的和主题；没给就从用户的研究库（观点库、最新收件箱、上期日历）里读。
+- 时间窗：默认分三层：本周逐日、未来 2–4 周、4–8 周只列硬日期。
+- 时区：默认用太平洋时间（PT），中国事件同时注明北京时间，括号里写美东交易日。
+- 输出：默认 Markdown，存进研究库（只追加不覆盖）；要求时再做 CSV 或 Page。
 
-## Goal
+## 第一步：先读上下文
+1. 读观点库，列出每条观点（编号）、它现在等待验证的事和认错条件。
+2. 读上一期日历的「未完成事项」和「事后复盘」，把还没落地的事项（延期申报、已宣布未生效的指数调整、解禁、听证）滚动进来。
+3. 读最新收件箱或用户转发的外部清单（分析师、YouTube 博主、Substack），作为交叉核对的来源，不直接照抄。
 
-Create a forward-looking calendar of market-moving events across Jerry's coverage universe, watchlist, positions, sectors, crypto themes, and macro calendar. Use it to prioritize attention, risk-manage binary events, and prepare pre/post-event research.
+## 第二步：按固定六条线找事件（不只翻日历）
+每条线都问两个问题：**什么新证据会改变行业或宏观判断？什么会改变股票（或资产）的供给或需求，即使基本面不变？**沿着问题去找最能回答它的公司、客户、供应商、监管机构、交易所或指数公司的原始公告和时间表。
 
-## Inputs to clarify only if missing
+### 1. 美国宏观与 Fed
+- FOMC（决议、点阵图、发布会、纪要）、Fed 官员讲话、褐皮书。
+- CPI、PPI、PCE、非农、初请、零售销售、ISM、GDP、消费者预期（纽约联储）、生产率与单位劳动成本、贸易帐。
+- 其他央行：日本、欧洲、英国、加拿大、澳洲、瑞士。
+- **必须写清基准方向**（加息、降息还是按兵不动，幅度多少，来源），不能只写「预期 25bp」。
 
-- Universe: tickers, positions, watchlist, sector/theme, or “my portfolio”.
-- Horizon: default to **next 4-8 weeks** if not specified.
-- Region/asset class: default to U.S. equities + relevant macro; include crypto if requested or portfolio includes it.
-- Output: default to concise Markdown; create CSV/Excel only if requested.
+### 2. 中国与港股
+- 政治局会议、中央经济工作会议（关注财政支出、扩大内需、资本市场表述）。
+- 社融、新增人民币贷款、M2（时间常待央行公告）、进出口、CPI/PPI、国民经济数据、PMI、外汇与黄金储备（看黄金储备盎司数变动）。
+- 沪深 300、上证 50、科创 50 等调样，恒生系列指数调整；生效日与尾盘被动调仓。
 
-## Discover by industry, not just by calendar category
+### 3. 流动性管道与财政
+- 纽约联储购债计划（如准备金管理购债 RMP）与下一期购债表、H.4.1 准备金、SOFR 与 SRF 用量、逆回购。
+- 财政部：国债拍卖（规模、截标时间）、季度再融资、TGA、企业预估税日、结算日。
+- 季末、年末的融资压力；拨款到期、债务上限等财政截止日（写清到期时刻、是否已有法案文本、几种可能结局）。
 
-For a broad weekly request, start from the relevant industries and the questions investors are trying to resolve. A ticker list is optional. For a named-company request, keep adjacent events only where they bear on that company. The event types below are prompts, not an exhaustive checklist.
+### 4. AI 产业链（按节点，见下方节点表）
+- 每个节点列出本期的财报、月度数据、行业大会和供应链事件，并写同业连带关系（如 AVGO 财报连带 MRVL、ANET、CIEN）。
 
-For each theme ask two independent questions: **What new evidence could change the industry outlook? What could change the supply of tradable shares or demand for them even if the outlook is unchanged?** Follow the question to the issuer, customer, supplier, regulator, exchange or index provider best placed to answer it. Check their original notices, filings and schedules in addition to release calendars. Look back for previously announced but unfinished matters whose next deadline, decision or effective date falls in the requested window.
+### 5. 股票供给与资金流
+- 解禁：写到股数、股份类别、生效时刻（例：最多 3.03 亿股，其中 A 类 1.74 亿、N 类 1.29 亿）。
+- 回购：区分「获得授权」「开始可执行」和「实际买入」。
+- 指数：纳入或剔除的公布日、完整名单日、生效交易日、受影响的跟踪资金；指数规则变化（成分股扩容等）。
+- 市场结构变化（交易时段延长等）。
+- 衍生品：月度期权到期、VIX 到期、季度四巫日、标普季度调整、罗素调整。
 
-Group related items under the industry question; keep dates visible and do not imply that neighboring events cause each other. In one sentence state what becomes knowable (name the metric or disclosure), or whose buying or selling needs may change and why. Do not attach a price prediction to every entry. Do not assume the exact timing or size of tracker trades. For major themes only, give the baseline and the next observable test if supported.
+### 6. 政策、监管、地缘与加密
+- 出口管制（BIS）、关税与贸易谈判节点、国会听证（含谁被邀请、是否确认出席）、行政命令、反垄断、SEC 规则、峰会（G20 等）。
+- 公司层面的监管节点：延期申报（12b-25）的到期窗口、许可听证、诉讼。
+- 加密：现货 ETF 流向、稳定币与市场结构立法节点、持币公司的融资事件、协议升级、代币解锁（Token Unlocks）、Deribit 期权到期。
 
-Separate announcement, expected window, actual disclosure and implementation. A late-filing notice is not the quarterly filing: track the filing window until the report appears, then identify disclosures incremental to the earnings release. An index addition already announced is not a new decision on rebalance day: distinguish publication of the full list from the effective session and identify the affected trackers. Eligibility to sell or authorization to buy is not an executed trade. Keep materially relevant undated items on a separate watchlist with the confirming source; do not assign an invented date. Use the reader's time zone (Pacific time by default for the weekly desk brief) and note the local trading session when dates cross.
+### 7. 休市与早收
+- 美股、港股、A 股的休市和早收日，年底和节假日必查。
 
-Coverage check: if there were no headline economic releases or scheduled earnings, what already-pending disclosures, industry milestones or changes to market flows would still merit attention this week? A missing source is not evidence that there is no event.
+覆盖自检：如果这周没有大数据也没有重要财报，还有哪些待披露事项、产业节点或资金流变化值得关注？找不到来源不代表没有事件。
 
-## Mandatory live verification
+## AI 产业链节点表
 
-Catalyst dates are mutable. Before producing a calendar, verify with current sources when possible:
+节点、代表公司与常规数据或事件见 [references/ai-supply-chain-nodes.md](references/ai-supply-chain-nodes.md)。
 
-- Earnings: company IR pages, Nasdaq/NYSE/company events pages, earnings calendars, yfinance if available.
-- Macro: Fed/FOMC calendar, BLS, BEA, Census, Treasury, official central bank/economic-release calendars.
-- Company/industry events: IR events pages, conference agendas, regulatory calendars, product launch pages, FDA/PDUFA calendars where relevant.
-- Existing portfolio/watchlist data: use Jerry's local tools/skills when relevant.
+## 必须做的实时核实
+日期会变。出稿前用当前来源核实：公司 IR、交易所日程、SEC EDGAR、美联储、BLS、BEA、Census、财政部、央行官网、指数公司公告、会议议程。未核实的写「未确认」，不编日期、规模或共识。共识数字写明来源。
 
-If a date is unverified or tentative, mark it clearly as **tentative/unconfirmed**.
+## 区分这些状态
+宣布、预期窗口、实际披露、生效执行要分开。延期申报不等于已交报告；已公布的指数纳入在生效日不是新决定；获得卖出资格或回购授权不等于成交。日期待定但重要的事项放进「重点跟踪（日期待定）」，并写确认来源。
 
-## Event types to capture
+## 写法
+- 重要性用三档：`**` 最重要、`*` 重要、不标为一般。
+- 每条格式：`日期 时间（PT）｜类别｜事件（标的）｜一句话看什么（两三个指标）｜检验哪条观点 → 什么结果算加强或削弱`。
+- 一句话只点要看的指标，不展开论证，不给每条都配价格预测。
+- 财报写盘前还是盘后和电话会时刻；同一时段多家财报合并成一行，按「依次看」写各自重点。
+- 事实、共识、管理层指引和推断分开标注。
 
-- **Earnings & financial**: earnings date/time, guidance updates, investor/analyst day, shareholder meeting, dividend/ex-date, debt maturity/refinancing.
-- **Corporate**: product launch, M&A milestone, management change, lockup expiration, major customer/supplier contract event.
-- **Regulatory**: FDA/PDUFA, antitrust decision, policy deadline, court/ruling dates.
-- **Industry**: conferences, trade shows, monthly industry data, competitor launches, supply-chain events.
-- **Macro**: FOMC, CPI, PPI, NFP, GDP, retail sales, Treasury refunding/auctions, major central bank decisions.
-- **Crypto**: protocol upgrades, unlocks, ETF/regulatory deadlines, major ecosystem conferences, token-specific events.
+## 输出结构
+1. **一句话本周主线**。
+2. **重点跟踪（日期待定）**。
+3. **本周逐日**（按上面的写法）。
+4. **月内后续重点**。
+5. **潜在变盘点**：只挑一到两个最关键的主题，写基准假设（含来源）、按时间顺序的验证步骤、以及对后续数据和观点的连锁影响。
+6. **对观点库的影响**：哪些观点本周会被检验，各自的加强和削弱条件。
+7. **与外部清单的交叉核对**：外部清单有、我们漏了的；我们有、外部没有的；信息冲突的。
+8. **未确认事项**。
+9. **事后复盘钩子**：每条重要事件事后要查的结果。
 
-## Output format
+## 事后复盘（闭环）
+事件发生后，在同一份日历末尾追加结果：实际数据或披露、1 日和 5 日价格反应、是否符合预期、对应观点是加强、削弱还是不变。观点有变化时，按观点库的规则追加（旧判断、新证据、判断是否改变、下一步验证什么）。长期追踪表的列：`date, ticker, event_type, event_name, confirmed_status, source_url, expected_metric, actual_outcome, price_reaction_1d, price_reaction_5d, view_id, view_effect, notes, follow_up_needed`。
 
-For a weekly desk brief, lead with the material industry questions, then list dated milestones, undated watch items and relevant later effective dates. For a structured calendar use these fields:
-
-| Date | Event | Ticker/Sector | Type | Impact | Status | Why it matters | Prep / positioning notes | Sources |
-|---|---|---|---|---|---|---|---|---|
-
-Impact: **High / Medium / Low**.  
-Status: **confirmed / tentative / unconfirmed**.
-
-Then add:
-
-1. **This week's key events** — bullets ranked by importance.
-2. **Next 2-4 weeks watchlist** — early heads-up.
-3. **Portfolio/watchlist implications** — what could move Jerry's positions or watchlist.
-4. **Research follow-ups** — questions to answer before the event.
-5. **Post-event review hooks** — what data/outcome to check afterward.
-
-## Analysis rules
-
-- Separate **date certainty** from **impact estimate**.
-- Do not recommend trades purely because an event exists; frame as research/risk-management prep.
-- For binary/high-volatility events, call out gap risk and position-sizing relevance.
-- For earnings, include consensus/expectations if available and explicitly label source.
-- For macro events, state the market-sensitive variable: inflation surprise, labor cooling/tightness, Fed path, yields, USD, liquidity, etc.
-- Archive useful past outcomes when Jerry asks to maintain a recurring tracker.
-
-## If building a recurring tracker
-
-Maintain columns for: `date`, `ticker`, `event_type`, `event_name`, `confirmed_status`, `source_url`, `expected_metric`, `actual_outcome`, `price_reaction_1d`, `price_reaction_5d`, `notes`, `follow_up_needed`.
+## 分析规则
+- 日期确定性和影响大小分开评。
+- 不因为有事件就建议交易，只做研究和风控准备；二元事件写出跳空风险。
+- 宏观事件写出市场敏感变量：通胀意外、就业、Fed 路径、长端利率、美元、流动性。
+- 商品、能源、医药（FDA）只在用户持仓或观点涉及时纳入。
