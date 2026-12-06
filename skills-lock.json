@@ -27,14 +27,14 @@
       }
     },
     "catalyst-calendar": {
-      "version": "1.0.0",
-      "sha256": "a00dda8578b4d36d25961cc101ebb96f717f8c8a6b683a26f35ebd1cb831a854",
+      "version": "1.1.0",
+      "sha256": "9fff23dbabc0cdf667d23544b9fea9d6a47b3bfc346dd56d29b71ed08fa18459",
       "files": {
-        "CHANGELOG.md": "54fde5cdd501dd2e5619f6a872d88c4af301ee9678fb94af0d3e65e0e0e07538",
+        "CHANGELOG.md": "71c0988c57e78e206ed4ec3f1a91d6b40a5451968ad1f02211f7041d29b5b609",
         "ORIGIN.md": "44e53db383da8927e53469eacb305f88f0a22e9fa98d0a4c55e82cfca1acfd4a",
-        "README.md": "d9af038905f317e3c8319e834220a1d5e0dd6124361d81891de5e56ec4b443c3",
-        "SKILL.md": "fd158b92aae4c97a5bde7e98f78b0c80dd5f52a14029d9c67640cfc611b7c557",
-        "skill.json": "33e507d163fef227cfd2b2e693da7955afd44603957cc4d16f420c6967ee0f3d"
+        "README.md": "8467e6f006accbc31a3242a1b0273f4ff629b68d9bff73e630287c847140fda7",
+        "SKILL.md": "48733508e92b2212538372cf45145746968474f9d0dbb16a15ea8e0722130a5d",
+        "skill.json": "33b44efadbc353b4e793814d9881c2d26195b523700d00307cd60b9434b53cf1"
       }
     },
     "comex-delivery-analysis": {

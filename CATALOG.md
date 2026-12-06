@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | [ai-infra-five-factor-investing](ai-infra-five-factor-investing/README.md) | 公司研究 | AI 基建产业链与五因素投资框架 | 1.0.0 | existing-repository-adaptation |
 | [analyze-equity-rotation](analyze-equity-rotation/README.md) | 市场与宏观 | 美股、风格及 AI 产业链轮动分析 | 1.0.0 | existing-repository |
-| [catalyst-calendar](catalyst-calendar/README.md) | 市场与宏观 | 跟踪公司、行业、宏观及加密资产的未来催化剂 | 1.0.0 | third-party-adaptation |
+| [catalyst-calendar](catalyst-calendar/README.md) | 市场与宏观 | 跟踪公司、行业、宏观及加密资产的未来催化剂 | 1.1.0 | third-party-adaptation |
 | [comex-delivery-analysis](comex-delivery-analysis/README.md) | 市场与宏观 | CME/COMEX 金属期货交割报告提取与集中度分析 | 1.0.0 | finance-repository-import |
 | [daily-portfolio-review](daily-portfolio-review/README.md) | 组合复盘 | 账户风险、盈亏归因与交易行为的完整复盘 | 1.0.1 | local-customization |
 | [earnings-day-after-trade](earnings-day-after-trade/README.md) | 交易框架 | 财报次日开盘区间交易计划 | 1.0.0 | local-framework |
