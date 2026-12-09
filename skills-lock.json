@@ -114,6 +114,17 @@
         "skill.json": "474cd8ee0028444dde5b5317b43b21a087547191c44414427ef3a58e54719084"
       }
     },
+    "fundamental-deep-dive": {
+      "version": "1.0.0",
+      "sha256": "092dd147ca5007ee2cb46ae76a5b9910324c07fdc9029fc637d30975ffc07dd1",
+      "files": {
+        "CHANGELOG.md": "47b96b70c1da6a4cff3175d555cb146c2881500dfeb2a91990ef5b1cd40794df",
+        "ORIGIN.md": "3ffa7f9955b3e8925659f57ccf1b1a317276b3e50af059af74795625c26aa327",
+        "README.md": "5742e358d57e466de9fae820759504eb384c8a80939bfcc8bfd69ccc54e68f82",
+        "SKILL.md": "01f6a8f8435afce976494e7f88e37d76801d326a3a80b506ad9f0c914cd51750",
+        "skill.json": "4c5bd02129a9b23adcca66ca108b026380e591a508d36686e7b9cd8afdb09ec5"
+      }
+    },
     "nfp-labor-market-analysis": {
       "version": "1.0.1",
       "sha256": "5ea57be0f8108781d7acd6bf660f35d522d7090d2a623c27c0e87398eafb9e1b",

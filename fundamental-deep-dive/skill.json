@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "fundamental-deep-dive",
+  "version": "1.0.0",
+  "summary": "按李录 Timberland 八步法做个股基本面分析",
+  "category": "公司研究",
+  "maintainer": "JerryGou96",
+  "skill_dependencies": [],
+  "runtime_requirements": [
+    "Agent 可用的网页/资料读取能力；使用最新信息时需联网核验"
+  ],
+  "origin": {
+    "kind": "attributed-framework-adaptation",
+    "evidence": "来源是李录 2006 年哥伦比亚商学院讲座中的 1998 年 Timberland 案例。@Penghui117 于 2026-12-06 在 X Article（https://x.com/Penghui117/status/2129565450656948731）把它改写成八步流程。JJ-I 于 2026-12-06 改编：为每一步补充信息收集渠道，调整成长股与科技股的阈值，增加第六步担忧量化表，并要求输出必须站边、写明认错条件。"
+  },
+  "license_status": "not-established-by-this-migration",
+  "publication_status": "repository-managed",
+  "baseline_date": "2026-12-06"
+}
