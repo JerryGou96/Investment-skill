@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
   "name": "catalyst-calendar",
-  "version": "1.1.0",
-  "summary": "跟踪公司、行业、宏观及加密资产的未来催化剂",
+  "version": "1.3.0",
+  "summary": "为观点库做前瞻催化剂日历，覆盖宏观、流动性、AI 产业链与解禁，并生成每期重点关注图",
   "category": "市场与宏观",
   "maintainer": "JerryGou96",
   "skill_dependencies": [],
   "runtime_requirements": [
-    "Agent 可用的网页/资料读取能力；使用最新信息时需联网核验"
+    "Agent 可用的网页/资料读取能力；使用最新信息时需联网核验",
+    "无头浏览器（Playwright 或 Chromium）以及可显示中文的字体，用于把重点关注图截成 PNG"
   ],
   "origin": {
     "kind": "third-party-adaptation",
-    "evidence": "原 SKILL.md 明确注明改编自 Anthropic financial-services catalyst-calendar。"
+    "evidence": "原技能改编自 Anthropic financial-services catalyst-calendar。2026-12-06 再改编，参考一位卖方分析师的周度重点事件清单格式（不点名）。"
   },
   "license_status": "not-established-by-this-migration",
   "publication_status": "repository-managed",
