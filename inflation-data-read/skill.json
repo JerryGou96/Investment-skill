@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "inflation-data-read",
+  "version": "1.0.0",
+  "summary": "美国通胀数据解读（CPI、PPI、PCE）",
+  "category": "市场与宏观",
+  "maintainer": "JerryGou96",
+  "skill_dependencies": [],
+  "runtime_requirements": [
+    "Agent 可用的网页/资料读取能力；使用最新信息时需联网核验"
+  ],
+  "origin": {
+    "kind": "local-framework",
+    "evidence": "用户于 2026-12-15 提供的 SKILL.md 原文入库；未附带上游仓库、作者或许可，正文未改写。"
+  },
+  "license_status": "not-established-by-this-migration",
+  "publication_status": "repository-managed",
+  "baseline_date": "2026-12-15"
+}
