@@ -114,6 +114,17 @@
         "skill.json": "474cd8ee0028444dde5b5317b43b21a087547191c44414427ef3a58e54719084"
       }
     },
+    "inflation-data-read": {
+      "version": "1.0.0",
+      "sha256": "f76baadd7fb144460954d90fe8306af6cca01934c1309aa251e84753fdc17c9b",
+      "files": {
+        "CHANGELOG.md": "d1c56b5f00e249baf03934d5683fd09d80db3a503a867d2bbddc451522af0d75",
+        "ORIGIN.md": "95baeb13e1f955500f95e978ba4f1b9d74be6de4a65488444283bc855458d55e",
+        "README.md": "bd4f268fa65221bcc9c6e98d6519b6867e1f40aa6e830a6d4fafb27009fadc90",
+        "SKILL.md": "f0ded1f6dc92ea0e82a70b5cc883618e11644b4f7e3005a18000ab43c7165e9a",
+        "skill.json": "208be0fd0b393fcec18baca181d96734f64925dd4794bac07aae3c972cfe221b"
+      }
+    },
     "nfp-labor-market-analysis": {
       "version": "1.0.1",
       "sha256": "5ea57be0f8108781d7acd6bf660f35d522d7090d2a623c27c0e87398eafb9e1b",
