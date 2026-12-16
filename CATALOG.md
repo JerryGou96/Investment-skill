@@ -18,6 +18,7 @@
 | [post-earnings-investment-review](post-earnings-investment-review/README.md) | 财报研究 | 保留 investment 定制的财报投资判断 | 1.0.0 | local-customization |
 | [saas-valuation-analyzer](saas-valuation-analyzer/README.md) | 公司研究 | SaaS 估值、增长效率和经营指标分析 | 1.0.0 | local-customization |
 | [serenity-alpha](serenity-alpha/README.md) | 公司研究 | 将新闻和需求变化转成可验证的投资研究假设 | 1.0.0 | user-framework-adaptation |
+| [short-signal-backtest](short-signal-backtest/README.md) | 交易框架 | 用历史同类情况判断短线抄底、反弹或突破是否值得做，并给出胜率、止损和失效条件 | 1.0.0 | attributed-framework-adaptation |
 | [stock-correlation](stock-correlation/README.md) | 数据与技术分析 | 收益率相关性、联动标的与滚动相关分析 | 1.0.0 | local-import-origin-unconfirmed |
 | [summarizing-earnings-calls](summarizing-earnings-calls/README.md) | 财报研究 | 电话会正文、管理层口径与分析师 Q&A 摘要 | 1.1.0 | third-party-adaptation |
 | [tech-earnings-deepdive](tech-earnings-deepdive/README.md) | 财报研究 | 科技财报的多模块、多视角深度研究 | 3.0.1 | third-party-local-adaptation |

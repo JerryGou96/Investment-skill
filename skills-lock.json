@@ -177,6 +177,17 @@
         "skill.json": "2e1bac72d5fe7e68016165e476c4af4c374886179f223cba21e517a27dd6bc40"
       }
     },
+    "short-signal-backtest": {
+      "version": "1.0.0",
+      "sha256": "02b8dfc12adfaee66d72b9c4792b8bc4cea343ea0cc5ec7ecae43fd1de9392f4",
+      "files": {
+        "CHANGELOG.md": "499a5585defd98bbcaff9feb0eff545953bba4d9339c509ae5fe8d604ca5bcb4",
+        "ORIGIN.md": "207b994b630d78b2dbf2735fe59d546dd97567e38142612de85b9cc360a89c00",
+        "README.md": "934bde71eb46129bc235143b20492d5b07a0a166ee0dd80972ec90192051d62c",
+        "SKILL.md": "112fc68d37d6553c57d079c59e47ed4438afe68996321a2017c01bd559b86025",
+        "skill.json": "50a7e720249951a43b12b284a4c9c95cc9feb235447af9d54842f17fd11722dc"
+      }
+    },
     "stock-correlation": {
       "version": "1.0.0",
       "sha256": "66831fe4219e5b37244b311ec9be3726f51b1da6338c759669756eb88dcaa14d",

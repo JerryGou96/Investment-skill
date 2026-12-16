@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "short-signal-backtest",
+  "version": "1.0.0",
+  "summary": "用历史同类情况判断短线抄底、反弹或突破是否值得做，并给出胜率、止损和失效条件",
+  "category": "交易框架",
+  "maintainer": "JerryGou96",
+  "skill_dependencies": [],
+  "runtime_requirements": [
+    "Python 3",
+    "pandas",
+    "yfinance 或可用的行情接口"
+  ],
+  "origin": {
+    "kind": "attributed-framework-adaptation",
+    "evidence": "来源：元琳朋友的 XLP 短线抄底回测报告，2026-12-16 抽象成通用框架。"
+  },
+  "license_status": "not-established-by-this-migration",
+  "publication_status": "repository-managed",
+  "baseline_date": "2026-12-16"
+}
