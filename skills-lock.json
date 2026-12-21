@@ -126,6 +126,19 @@
         "skill.json": "208be0fd0b393fcec18baca181d96734f64925dd4794bac07aae3c972cfe221b"
       }
     },
+    "investment-research-archiving": {
+      "version": "1.1.0",
+      "sha256": "82c68a3a69eb14c9c71fe9ca0aa6095c4b09b070c6417360ebe5880a4271d544",
+      "files": {
+        "CHANGELOG.md": "5974a36886660390fad2493300ce79e990abdbaf1ea0331a19f2889507426834",
+        "ORIGIN.md": "2b781d21aeae1bfd9b3c28108bd309ea7d6f45bd268608c45c4a3293068ffa60",
+        "README.md": "152acba0b438a4408b85c3ba250d43d7a49782c62b45c8f1a186f5986eeba7ee",
+        "SKILL.md": "0283369426d3af65cb60a96ddb39ba9cff23543312fd61c52e61adf56d2c0357",
+        "references/page-maintenance-and-staleness.md": "ae02139515cb582e06d70273310018b00957375c8594876153a75ed5e09e19b8",
+        "references/vault-validator-errors.md": "17dd198e299907c7f126674324e5d06d73696550cb9f906c1de421fbe00d9473",
+        "skill.json": "eb268f2d27c9b6639a38560888d2abddcf1a9cea2ca5e446d48570d716f7e0c4"
+      }
+    },
     "nfp-labor-market-analysis": {
       "version": "1.0.1",
       "sha256": "5ea57be0f8108781d7acd6bf660f35d522d7090d2a623c27c0e87398eafb9e1b",

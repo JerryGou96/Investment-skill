@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "investment-research-archiving",
+  "version": "1.1.0",
+  "summary": "投研归档写入路径：记录、结项、页面保鲜与失效判定",
+  "category": "研究流程",
+  "maintainer": "JerryGou96",
+  "skill_dependencies": [
+    "sell-side-research-analysis",
+    "policy-regulation-investment-research"
+  ],
+  "runtime_requirements": [
+    "Python 3",
+    "本地 AgentBrain 脚本 investment_memory.py / investment_wiki.py"
+  ],
+  "origin": {
+    "kind": "local-authoring",
+    "evidence": "JJ-I 在 investment profile 内由实际校验器报错与页面稀释事故归纳而成。"
+  },
+  "license_status": "MIT",
+  "publication_status": "repository-managed",
+  "baseline_date": "2026-12-20"
+}
